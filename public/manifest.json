@@ -1,0 +1,16 @@
+{
+  "name": "Yashvi Thakkar — Cybersecurity Portfolio",
+  "short_name": "Yashvi Thakkar",
+  "description": "Cybersecurity-focused Computer Science Engineering student portfolio.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#05070A",
+  "theme_color": "#05070A",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
